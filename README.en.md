@@ -94,7 +94,11 @@ Report ordinary bugs or suggestions in [Issues](https://github.com/mrTomny/TOMNY
 
 [Support TOMNY Labs via YooMoney](https://yoomoney.ru/fundraise/1J6VD9DG74P.260723).
 
-## Third-party components
+## Acknowledgments and third-party components
+
+**Special thanks to the [Common Network](https://t.me/CommonNetwork) team.** Their VPN subscription enabled us to develop, configure and test the integrated VPN client in TOMNY Browser — Genesis under real-world conditions. Thank you for your work and contribution to the project's development!
+
+This acknowledgment reflects the role of their service in testing; it does not imply an official partnership.
 
 Genesis uses [Chromium](https://www.chromium.org/), [CEF](https://github.com/chromiumembedded/cef), [sing-box](https://github.com/SagerNet/sing-box), [Xray-core](https://github.com/XTLS/Xray-core) and [Node.js](https://nodejs.org/). These projects have their own licenses and distribution terms. Genesis is independent of those projects. No open-source license for Genesis itself is asserted here.
 

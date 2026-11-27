@@ -168,6 +168,10 @@ Shields не гарантирует блокировку всей рекламы
 
 ## Благодарности и сторонние компоненты
 
+**Особая благодарность команде [Common Network](https://t.me/CommonNetwork).** Благодаря их VPN-подписке мы смогли разработать, настроить и испытать встроенный VPN-клиент TOMNY Browser — Genesis в реальных условиях. Спасибо за вашу работу и вклад в развитие проекта!
+
+Упоминание Common Network — благодарность за практическую возможность тестирования, а не заявление об официальном партнёрстве.
+
 Genesis использует [Chromium](https://www.chromium.org/), [CEF](https://github.com/chromiumembedded/cef), [sing-box](https://github.com/SagerNet/sing-box), [Xray-core](https://github.com/XTLS/Xray-core) и [Node.js](https://nodejs.org/). Эти проекты имеют собственные лицензии и условия распространения. TOMNY Browser — самостоятельный проект, не официальный продукт перечисленных разработчиков.
 
 ---
