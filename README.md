@@ -11,6 +11,18 @@
     <img src="https://img.shields.io/badge/Status-Public%20Preview-70529B?style=flat-square" alt="Public Preview">
   </p>
   <p><a href="#установка">Установка</a> · <a href="#возможности">Возможности</a> · <a href="#дорожная-карта">Дорожная карта</a> · <a href="#обратная-связь">Обратная связь</a></p>
+  <p>
+    <a href="https://github.com/mrTomny/TOMNY-Browser-Genesis/releases/download/0.3.0-rc.3/TOMNYBrowserGenesisSetup.exe">
+      <img src="https://img.shields.io/badge/СКАЧАТЬ-Windows%20x64-70529B?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать Genesis">
+    </a>
+  </p>
+  <p>
+    <sub>Версия 0.3.0-rc.3 • 166,2 МиБ • Public Preview</sub>
+  </p>
+    <p>
+    <img src="https://img.shields.io/github/downloads/mrTomny/TOMNY-Browser-Genesis/total?style=flat-square&color=70529B" alt="Downloads">
+    <img src="https://img.shields.io/github/stars/mrTomny/TOMNY-Browser-Genesis?style=flat-square&color=C38C60" alt="Stars">
+  </p>
 </div>
 
 ---
