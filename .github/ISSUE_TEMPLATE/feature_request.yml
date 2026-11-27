@@ -1,0 +1,21 @@
+name: Предложение / Feature request
+description: Предложить улучшение Genesis
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу нужно решить? / What problem should be solved?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предлагаемое решение / Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы и дополнительные сведения / Alternatives and context
+      description: Не включайте личные данные или секреты.

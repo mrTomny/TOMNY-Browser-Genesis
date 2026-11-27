@@ -1,0 +1,45 @@
+name: Ошибка / Bug report
+description: Сообщить о проблеме Genesis (не для уязвимостей)
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Не публикуйте пароли, cookies, токены, VPN-подписки и личные журналы.
+        Потенциальные уязвимости: [SECURITY.md](https://github.com/mrTomny/TOMNY-Browser-Genesis/blob/main/SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Версия Genesis / Browser version
+      placeholder: 0.3.0-rc.3
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Версия Windows и архитектура / Windows version and architecture
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемый результат / Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактический результат / Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Дополнительные сведения / Sanitized logs
+      description: Только обезличенные данные.
