@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Windows-x64-70529B?style=flat-square" alt="Windows x64">
     <img src="https://img.shields.io/badge/C%2B%2B-20-70529B?style=flat-square" alt="C++20">
     <img src="https://img.shields.io/badge/Chromium-154-C38C60?style=flat-square" alt="Chromium 154 (public RC)">
-    <img src="https://img.shields.io/badge/Development-CEF%200.2.0%20P15-C38C60?style=flat-square" alt="Development CEF 0.2.0 Package 15">
+    <img src="https://img.shields.io/badge/Development-CEF%200.2.0%20P32-C38C60?style=flat-square" alt="Development CEF 0.2.0 Package 32">
     <img src="https://img.shields.io/badge/Status-Public%20Preview-70529B?style=flat-square" alt="Public Preview">
   </p>
   <p><a href="https://github.com/mrTomny/TOMNY-Browser-Genesis/releases/download/0.3.0-rc.3/TOMNYBrowserGenesisSetup.exe"><img src="https://img.shields.io/badge/Download-Windows%20x64-70529B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Genesis"></a></p>
@@ -15,7 +15,7 @@
   <p><img src="https://img.shields.io/github/downloads/mrTomny/TOMNY-Browser-Genesis/total?style=flat-square&color=70529B" alt="Downloads"> <img src="https://img.shields.io/github/stars/mrTomny/TOMNY-Browser-Genesis?style=flat-square&color=C38C60" alt="Stars"></p>
 </div>
 
-> Early public preview, not a stable release. The latest development build uses TOMNY CEF 0.2.0 Package 15; it has not been released.
+> Early public preview, not a stable release. The Genesis 0.5.0-beta.3.3 test build uses TOMNY CEF 0.2.0 Package 32; it has not been released.
 
 ## About
 
@@ -43,26 +43,28 @@ TOMNY Browser — Genesis is a personal native Windows browser project under the
 
 VPN is browser-scoped; it is not a system VPN or firewall. A compatible user-provided subscription is required. Not all formats or protocols are supported. Shields does not guarantee blocking all ads or malicious resources. Performance advantages over other browsers and the absence of all network leaks have not been established.
 
-## Development status — December 24, 2026
+## Development status — December 27, 2026
 
-**The latest development build uses TOMNY CEF 0.2.0 Package 15.** It is not the installer currently available in Releases.
+**Genesis 0.5.0-beta.3.3 · TOMNY CEF 0.2.0 Package 32 · Chromium 158.0.8127.108.** This is a test build, not a new public installer. Releases still contains the earlier 0.3.0-rc.3 Preview.
 
 | Area | Development progress |
 | --- | --- |
-| Engine | A custom-modified CEF based on Chromium 158.0.8127.108; network and audio controls are integrated at the engine level. |
-| Network adapters | Independent profile settings and physical adapter selection. Two physical adapters were tested; combined adapter/VPN switching remains under acceptance testing. |
-| VPN and DNS | Profile-level settings, quick per-tab VPN/normal connection selection, independently controlled DNS. The author confirmed simultaneous VPN and DNS on Package 15. |
-| Downloads | VPN or direct route and file destination selection in the download dialog; download types, closing tabs and connection changes still need acceptance testing. |
-| Prism Audio | Independent profile output devices, tab volume and mute; tested with ordinary profiles and two outputs. |
-| Shields | Integrated filtering module; integration acceptance with the new engine continues. |
-| Password Vault | Saving and autofill have been exercised in isolated profiles. Full replacement of Chromium's password manager in ordinary profiles is the next stage. |
-| Page overview | The button is a placeholder; a real tab overview with thumbnails is planned. |
+| Engine | Engine-level network and audio controls; separate FFmpeg DLL. MP4 (H.264/AAC) and WebM (VP8/Vorbis) playback checked. |
+| Networking | Per-profile physical adapter selection, independent VPN/DNS and per-tab direct/VPN selection. Simultaneous VPN and DNS and five successful YouTube reloads out of five were confirmed on Package 15. |
+| Downloads | Independent route and destination selection; a local test confirmed completion after the source tab was closed. Compatibility with all links is not claimed. |
+| Prism | Dual View persists across tab switches. Task manager shows process-to-tab relationships and resource usage; button and page-loading feedback improved. |
+| Prism Audio | Independent profile output devices and tab audio control. Final Cinema mode acceptance remains pending. |
+| Shields 0.3.2.1 | Updated component integrated; repeated application of identical cosmetic rules corrected. Filtering and rule-distribution acceptance continues. |
+| Password manager | Uses Chromium's native form recognition, saving and autofill with Genesis styling; the author confirmed working real-site scenarios. Migration, isolation and protected access need further acceptance. |
+| Page overview and extensions | Tab thumbnails and compatibility with extension stores are planned. |
 
 ### Package 15 checkpoint
 
-A reproducible page-reload failure over VPN (`ERR_ABORTED (-3)`) was fixed in the development browser by addressing premature Service Worker termination. Three local regression scenarios each passed 18 checks; one needed a rerun after a separate socket error. The author confirmed that YouTube loaded and refreshed successfully five out of five times, then confirmed that VPN and DNS worked together.
+A reproducible reload failure over VPN (`ERR_ABORTED (-3)`) linked to premature Service Worker termination was fixed. The author confirmed five successful YouTube reloads out of five and simultaneous VPN and DNS. This verifies specific scenarios, not every site, provider or possible leak.
 
-This verifies the specific regression, not every website, provider, network combination or possible leak. Full download, Cinema mode, Password Vault and installer acceptance is still ahead.
+### Before release
+
+Profile-preserving upgrade, clean Windows compatibility, FFmpeg replacement and third-party distribution terms remain under review. **No new installer has been published.** The next development milestone after release is Chromium extension compatibility, including installation from compatible stores.
 
 ## Install the public Preview
 
@@ -93,9 +95,9 @@ A checksum is not a substitute for a digital signature.
 | Version | Planned milestone |
 | --- | --- |
 | 0.3.0 | Published RC; ongoing development on TOMNY CEF 0.2.0 |
-| 0.4.0 | TOMNY Password Vault: isolated tests completed; full integration next |
+| 0.4.0 | Password manager: native Chromium integration checked; final migration and acceptance pending |
 | 0.5.0 | TOMNY Transfer Engine: parts of route control in development; acceptance pending |
-| 0.5.1 | Personal Edition stabilization |
+| 0.5.1 | Personal Edition stabilization and release acceptance |
 | 0.6.0 | Everyday features and Settings 2.0 |
 | 0.7.0 | Extensions, networking, Shields, AltheraCore and modularity |
 | 0.8.0 | Functional parity with the Python edition |
@@ -106,7 +108,7 @@ Plans are not release-date commitments. See [Roadmap (RU)](ROADMAP.md), [Changel
 
 ## Technology
 
-C++20, Win32; public RC: CEF 154.0.34 / Chromium 154.0.8037.98; Development: TOMNY CEF 0.2.0 Package 15 / Chromium 158.0.8127.108; HTML/CSS/JavaScript, MSVC, CMake, Ninja, Windows Core Audio / WASAPI, sing-box, Xray, bundled Node.js and Windows PowerShell.
+C++20, Win32; public RC: CEF 154.0.34 / Chromium 154.0.8037.98; Development: TOMNY CEF 0.2.0 Package 32 / Chromium 158.0.8127.108; HTML/CSS/JavaScript, MSVC, CMake, Ninja, Windows Core Audio / WASAPI, sing-box, Xray, bundled Node.js and Windows PowerShell.
 
 ## Feedback and security
 
@@ -122,7 +124,7 @@ Report ordinary bugs or suggestions in [Issues](https://github.com/mrTomny/TOMNY
 
 This acknowledgment reflects the role of their service in testing; it does not imply an official partnership.
 
-Genesis uses [Chromium](https://www.chromium.org/), [CEF](https://github.com/chromiumembedded/cef), [sing-box](https://github.com/SagerNet/sing-box), [Xray-core](https://github.com/XTLS/Xray-core) and [Node.js](https://nodejs.org/). These projects have their own licenses and distribution terms. Genesis is independent of those projects. This public repository contains documentation and the earlier Preview installer; Genesis source code and the new development build have not been published. No open-source license for Genesis itself is asserted here.
+Genesis uses [Chromium](https://www.chromium.org/), [CEF](https://github.com/chromiumembedded/cef), [sing-box](https://github.com/SagerNet/sing-box), [Xray-core](https://github.com/XTLS/Xray-core) and [Node.js](https://nodejs.org/). These projects have their own licenses and distribution terms. Genesis is independent of those projects. This public repository contains documentation and the earlier Preview installer; Genesis source code and the new development build have not been published. The planned Genesis release is free of charge with proprietary project source code; third-party licenses remain applicable. Distribution terms for the new package are under review.
 
 ---
 
