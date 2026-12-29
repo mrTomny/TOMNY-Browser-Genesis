@@ -6,125 +6,78 @@
   <p>
     <img src="https://img.shields.io/badge/Windows-x64-70529B?style=flat-square" alt="Windows x64">
     <img src="https://img.shields.io/badge/C%2B%2B-20-70529B?style=flat-square" alt="C++20">
-    <img src="https://img.shields.io/badge/Chromium-154-C38C60?style=flat-square" alt="Chromium 154 (public RC)">
-    <img src="https://img.shields.io/badge/Development-CEF%200.2.0%20P32-C38C60?style=flat-square" alt="Development CEF 0.2.0 Package 32">
-    <img src="https://img.shields.io/badge/Status-Public%20Preview-70529B?style=flat-square" alt="Public Preview">
+    <img src="https://img.shields.io/badge/Chromium-158-C38C60?style=flat-square" alt="Chromium 158">
+    <img src="https://img.shields.io/badge/TOMNY%20CEF-0.2.0-C38C60?style=flat-square" alt="TOMNY CEF 0.2.0">
+    <img src="https://img.shields.io/badge/Status-Public%20Release-70529B?style=flat-square" alt="Public Release">
   </p>
-  <p><a href="https://github.com/mrTomny/TOMNY-Browser-Genesis/releases/download/0.3.0-rc.3/TOMNYBrowserGenesisSetup.exe"><img src="https://img.shields.io/badge/Download-Windows%20x64-70529B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Genesis"></a></p>
-  <p><sub>Published installer: 0.3.0-rc.3 · 166.2 MiB · Public Preview</sub></p>
+  <p><a href="https://github.com/mrTomny/TOMNY-Browser-Genesis/releases/download/0.5.0/Genesis_0.5.0_Setup.exe"><img src="https://img.shields.io/badge/Download-Windows%20x64-70529B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Genesis"></a></p>
+  <p><sub>Installer: 0.5.0 · 303.5 MB · Windows x64</sub></p>
   <p><img src="https://img.shields.io/github/downloads/mrTomny/TOMNY-Browser-Genesis/total?style=flat-square&color=70529B" alt="Downloads"> <img src="https://img.shields.io/github/stars/mrTomny/TOMNY-Browser-Genesis?style=flat-square&color=C38C60" alt="Stars"></p>
 </div>
 
-> Early public preview, not a stable release. The Genesis 0.5.0-beta.3.3 test build uses TOMNY CEF 0.2.0 Package 32; it has not been released.
+**[Genesis 0.5.0](https://github.com/mrTomny/TOMNY-Browser-Genesis/releases/tag/0.5.0)** is the public Windows x64 release based on TOMNY CEF 0.2.0 and Chromium 158.0.8127.108.
 
 ## About
 
-TOMNY Browser — Genesis is a personal native Windows browser project under the name TOMNY Labs (a project name, not a registered company), built with C++20 and Chromium Embedded Framework (CEF). It evolves the original Python-based TOMNY Browser into a new native application. Genesis uses Chromium through CEF. TOMNY CEF is a custom modification of CEF/Chromium, not a standalone web engine built from scratch.
+Genesis is a personal TOMNY Labs project (a project name, not a registered company), built in C++20 with Chromium Embedded Framework. TOMNY CEF is a modification of CEF/Chromium, not a standalone web engine written from scratch.
 
-## What makes Genesis different?
+## Features
 
-- **Independent environments:** separate profiles for work, personal accounts and entertainment, with their own site data and settings.
-- **Network control:** choose Direct, VPN or Block rules for domains within a profile.
-- **Independent audio:** watch a movie on a TV while another profile uses headphones or speakers on the same PC.
-
-## Public Preview features
-
-| Module | Available in the preview |
+| Component | Available in Genesis 0.5.0 |
 | --- | --- |
-| Prism UI | Custom start page, tabs, address bar, history, bookmarks, downloads, quick controls, colors and scaling |
-| Prism Switch | Separate profiles and windows, Cinema and Incognito modes |
-| TOMNY VPN | sing-box and Xray, installation and update checks for VPN cores, compatible subscriptions, provider metadata, compatible HWID subscriptions, URLTest, connection diagnostics and limited recovery |
-| Network Matrix | Per-profile domain rules (Direct / VPN / Block), DNS and DoH settings, restrictions on non-proxied WebRTC UDP |
-| TOMNY Shields | Network and supported cosmetic filtering, exceptions and blocked-request counter |
-| Prism Audio | Per-profile Windows audio output, live switching, volume, mute, device availability and saved settings for normal profiles |
-| Resource Governor | Resource monitoring, configurable memory policies and Smart Discard for eligible inactive tabs |
-| Downloads | Standard CEF downloads, progress, history, destination selection, cancellation and retry |
-| Session and storage | Saved ordinary-profile settings, bookmarks, history and session state |
+| Prism | Tabs, history, bookmarks, Dual View, session restoration, customizable appearance and quick controls |
+| Profiles | Independent site data and settings, Cinema and Incognito modes |
+| Networking | Per-profile adapter selection, Network Matrix, DNS/DoH, sing-box and Xray; per-tab routes in supported routing mode |
+| TOMNY Shields 0.3.2.1 | Network and cosmetic filtering, local acquisition and validation of original AdGuard lists |
+| Passwords | Chromium password saving and autofill with Genesis UI |
+| Notifications | Genesis-style site notifications and permission management |
+| Prism Audio | Independent profile output, volume and tab audio controls |
+| Resources | Task manager, CPU, memory and networking monitoring, Smart Discard |
+| Downloads | Destination selection, transfer controls and supported route options |
+| Media | H.264/AAC through Windows system decoders in supported configurations; WebM |
 
-VPN is browser-scoped; it is not a system VPN or firewall. A compatible user-provided subscription is required. Not all formats or protocols are supported. Shields does not guarantee blocking all ads or malicious resources. Performance advantages over other browsers and the absence of all network leaks have not been established.
+VPN is browser-scoped and requires a compatible user-provided subscription. Shields does not guarantee blocking every advertisement or threat.
 
-## Development status — December 27, 2026
+## Installation
 
-**Genesis 0.5.0-beta.3.3 · TOMNY CEF 0.2.0 Package 32 · Chromium 158.0.8127.108.** This is a test build, not a new public installer. Releases still contains the earlier 0.3.0-rc.3 Preview.
+1. Download [Genesis_0.5.0_Setup.exe](https://github.com/mrTomny/TOMNY-Browser-Genesis/releases/download/0.5.0/Genesis_0.5.0_Setup.exe) (303.5 MB).
+2. Install and start Genesis using its shortcut. The profile manager opens first.
+3. For Shields, allow list downloads in Settings and enable protection. For VPN, install the desired core and add a compatible subscription.
 
-| Area | Development progress |
-| --- | --- |
-| Engine | Engine-level network and audio controls; separate FFmpeg DLL. MP4 (H.264/AAC) and WebM (VP8/Vorbis) playback checked. |
-| Networking | Per-profile physical adapter selection, independent VPN/DNS and per-tab direct/VPN selection. Simultaneous VPN and DNS and five successful YouTube reloads out of five were confirmed on Package 15. |
-| Downloads | Independent route and destination selection; a local test confirmed completion after the source tab was closed. Compatibility with all links is not claimed. |
-| Prism | Dual View persists across tab switches. Task manager shows process-to-tab relationships and resource usage; button and page-loading feedback improved. |
-| Prism Audio | Independent profile output devices and tab audio control. Final Cinema mode acceptance remains pending. |
-| Shields 0.3.2.1 | Updated component integrated; repeated application of identical cosmetic rules corrected. Filtering and rule-distribution acceptance continues. |
-| Password manager | Uses Chromium's native form recognition, saving and autofill with Genesis styling; the author confirmed working real-site scenarios. Migration, isolation and protected access need further acceptance. |
-| Page overview and extensions | Tab thumbnails and compatibility with extension stores are planned. |
+Fresh installations default to `C:\Program Files\TOMNY Browser Genesis`. Profile data stays separately in `%LOCALAPPDATA%\TOMNY Labs\TOMNY Browser Genesis`; updating an existing installation preserves its installation location.
 
-### Package 15 checkpoint
+SHA-256: `2588D503CA2C610554C51C8776D1BA95036A7B9C194B08C64B534AEC16C99F17`.
 
-A reproducible reload failure over VPN (`ERR_ABORTED (-3)`) linked to premature Service Worker termination was fixed. The author confirmed five successful YouTube reloads out of five and simultaneous VPN and DNS. This verifies specific scenarios, not every site, provider or possible leak.
+Installation was tested in clean Windows Sandbox, and a profile-preserving upgrade was tested on the author's workstation. Linux, macOS and ARM64 support is not claimed. The installer has no publisher digital signature.
 
-### Before release
+## Known limitations
 
-Profile-preserving upgrade, clean Windows compatibility, FFmpeg replacement and third-party distribution terms remain under review. **No new installer has been published.** The next development milestone after release is Chromium extension compatibility, including installation from compatible stores.
-
-## Install the public Preview
-
-1. Download the Windows x64 installer from [Releases](https://github.com/mrTomny/TOMNY-Browser-Genesis/releases).
-2. Install and start Genesis from its shortcut.
-3. For VPN, install the desired core in the browser and add a compatible subscription.
-
-The rc.3 installer was tested by the author in Windows Sandbox. Python, a development environment and a separately installed Node.js are not required; the VPN updater uses Windows PowerShell 5.1. The full Windows compatibility matrix is not yet established. Linux, macOS and ARM64 support is not claimed.
-
-User data is stored in `%LOCALAPPDATA%\TOMNY Labs\TOMNY Browser Genesis`, separately from the installed application.
-
-**SHA-256 of the published rc.3 installer (GitHub asset metadata):**
-
-`b3613ff233d88a01fe186db10106cb50494c6e93c1b97797ce475609dbfd3563`
-
-A checksum is not a substitute for a digital signature.
-
-## Known limitations of the published installer
-
-- Windows Sandbox testing confirmed installation, shortcut launch, profiles, AppData storage, VPN core downloads, subscription setup, VPN connection and Shields.
-- Direct executable launch was marked as failed in a separate rc.3 acceptance test; its cause is unresolved. Shortcut launch succeeded.
-- Audio routing and extended playback were tested on earlier development builds.
-- A dedicated password manager, advanced Transfer Engine and full Chromium extension compatibility are not yet available.
-- Digital signing and full platform compatibility testing remain unfinished. Do not disable OS security to bypass warnings.
+- The first PRISM DNS switch after installation or upgrade may require a browser restart. If affected, check VPN core updates.
+- When system proxy policy is active, Chromium compatibility mode preserves it and offers profile-level DoH; custom plain DNS by IP and per-tab DNS require Genesis routing.
+- Shields rule updates require the ordinary route and system DNS; protected routes are not bypassed. The previous working list remains available if an update fails.
+- Full extension store compatibility and the complete Windows compatibility matrix are future work. Do not disable OS security to bypass warnings.
 
 ## Roadmap
 
-| Version | Planned milestone |
-| --- | --- |
-| 0.3.0 | Published RC; ongoing development on TOMNY CEF 0.2.0 |
-| 0.4.0 | Password manager: native Chromium integration checked; final migration and acceptance pending |
-| 0.5.0 | TOMNY Transfer Engine: parts of route control in development; acceptance pending |
-| 0.5.1 | Personal Edition stabilization and release acceptance |
-| 0.6.0 | Everyday features and Settings 2.0 |
-| 0.7.0 | Extensions, networking, Shields, AltheraCore and modularity |
-| 0.8.0 | Functional parity with the Python edition |
-| 0.9.0 | Genesis Next |
-| 1.0.0 | First stable public release |
+Next: first-switch DNS fixes, route-aware Shields updates, stability improvements and Chromium extensions. See [Roadmap (RU)](ROADMAP.md) and [Changelog](CHANGELOG.md). Release schedules may change.
 
-Plans are not release-date commitments. See [Roadmap (RU)](ROADMAP.md), [Changelog (RU)](CHANGELOG.md) and [FAQ (RU)](FAQ.md).
+## Technology and licenses
 
-## Technology
+C++20, Win32, TOMNY CEF 0.2.0 / Chromium 158, HTML/CSS/JavaScript, MSVC, CMake, Ninja, Windows Core Audio, sing-box, Xray, Node.js and PowerShell.
 
-C++20, Win32; public RC: CEF 154.0.34 / Chromium 154.0.8037.98; Development: TOMNY CEF 0.2.0 Package 32 / Chromium 158.0.8127.108; HTML/CSS/JavaScript, MSVC, CMake, Ninja, Windows Core Audio / WASAPI, sing-box, Xray, bundled Node.js and Windows PowerShell.
+Genesis is free, closed-source software. [TOMNY CEF 0.2.0](https://github.com/mrTomny/TOMNY-CEF/releases/tag/v0.2.0) is published separately. Third-party notices and corresponding FFmpeg source are included in the installer. Original [AdGuard lists](https://github.com/AdguardTeam/AdguardFilters) are acquired locally by the user, not bundled.
 
 ## Feedback and security
 
-Report ordinary bugs or suggestions in [Issues](https://github.com/mrTomny/TOMNY-Browser-Genesis/issues). Include the browser version, Windows version, steps to reproduce and expected/actual behavior. Never attach passwords, cookies, tokens, VPN subscriptions or private logs. For potential security vulnerabilities, see [SECURITY.md](SECURITY.md).
+[Issues](https://github.com/mrTomny/TOMNY-Browser-Genesis/issues) · [FAQ (RU)](FAQ.md) · [SECURITY](SECURITY.md). Include product and Windows versions, reproduction steps and expected/actual behavior. Never attach credentials, cookies, tokens or VPN subscriptions.
 
 ## Support the project
 
-[Support TOMNY Labs via YooMoney](https://yoomoney.ru/fundraise/1J6VD9DG74P.260723).
+[Optional support for TOMNY Labs on Boosty](https://boosty.to/tomnylabs).
 
-## Acknowledgments and third-party components
+## Acknowledgments
 
-**Special thanks to the [Common Network](https://t.me/CommonNetwork) team.** Their VPN subscription enabled us to develop, configure and test the integrated VPN client in TOMNY Browser — Genesis under real-world conditions. Thank you for your work and contribution to the project's development!
-
-This acknowledgment reflects the role of their service in testing; it does not imply an official partnership.
-
-Genesis uses [Chromium](https://www.chromium.org/), [CEF](https://github.com/chromiumembedded/cef), [sing-box](https://github.com/SagerNet/sing-box), [Xray-core](https://github.com/XTLS/Xray-core) and [Node.js](https://nodejs.org/). These projects have their own licenses and distribution terms. Genesis is independent of those projects. This public repository contains documentation and the earlier Preview installer; Genesis source code and the new development build have not been published. The planned Genesis release is free of charge with proprietary project source code; third-party licenses remain applicable. Distribution terms for the new package are under review.
+Special thanks to [Common Network](https://t.me/CommonNetwork) for enabling real-world VPN testing. This is an acknowledgment, not a claim of official partnership.
 
 ---
 
